@@ -16,4 +16,4 @@ This resource is free and openly licensed under CC BY 4.0. You may use, adapt, t
 
 **How this was made:** the code was written with generative AI tools. The subject content, structure, scenarios and expected answers were designed by the author.
 
-**Known issue:** the AI Tutor feature is currently not responding. The modules, simulations and assessment work.
+**Note:** the AI Tutor feature has been switched off while it is being repaired. The modules, simulations and assessment work.
