@@ -19,6 +19,6 @@ This resource is free and openly licensed. You may use, adapt, translate and sha
 
 **Author:** Rahul Sharma, Dehradun, India
 
-**How this was made:** the code was written with Claude (Anthropic). The subject content, structure, scenarios and expected answers were designed and checked by the author.
+**How this was made:** the subject content, structure, scenarios and expected answers were designed and checked by the author.
 
 **Note:** the AI Tutor feature has been switched off while it is being repaired. The modules, simulations and assessment work.
