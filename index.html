@@ -294,43 +294,6 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
 .rs-l{font-size:.62rem;color:var(--mu);text-transform:uppercase;letter-spacing:.08em}
 .res-btns{display:flex;gap:.65rem;justify-content:center;flex-wrap:wrap}
 
-/* ── AI TUTOR DRAWER (hidden until the tutor is fixed) ── */
-#ai-drawer{display:none !important}
-#ai-drawer{
-  position:fixed;right:0;top:0;bottom:0;width:380px;
-  background:var(--surf);border-left:1px solid var(--b1);
-  display:flex;flex-direction:column;z-index:500;
-  transform:translateX(100%);transition:transform .3s cubic-bezier(.25,.8,.25,1);
-}
-#ai-drawer.open{transform:translateX(0)}
-.ai-head{padding:1rem 1.1rem;border-bottom:1px solid var(--b1);display:flex;align-items:center;gap:.75rem}
-.ai-avatar{width:34px;height:34px;border-radius:8px;background:linear-gradient(135deg,var(--ic),var(--vi));display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
-.ai-head-text{flex:1}
-.ai-head-name{font-weight:700;font-size:.87rem}
-.ai-head-sub{font-size:.62rem;color:var(--mu)}
-.ai-close{background:none;border:none;color:var(--mu);font-size:1.2rem;cursor:pointer;padding:.25rem;border-radius:4px}
-.ai-close:hover{background:var(--dim);color:var(--tx)}
-.ai-ctx{padding:.65rem 1rem;background:var(--icd);border-bottom:1px solid rgba(0,212,240,.15);font-size:.68rem;color:var(--ic);display:flex;align-items:center;gap:.4rem}
-.ai-msgs{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.75rem;scrollbar-width:thin;scrollbar-color:var(--dim) transparent}
-.ai-msg{max-width:88%;font-size:.8rem;line-height:1.65;padding:.7rem .9rem;border-radius:10px;animation:fbIn .22s ease}
-.ai-msg.bot{background:var(--card);border:1px solid var(--b1);align-self:flex-start;border-radius:4px 10px 10px 10px;color:var(--mu)}
-.ai-msg.bot strong{color:var(--tx)}
-.ai-msg.user{background:var(--fldb);border:1px solid rgba(255,99,32,.25);align-self:flex-end;border-radius:10px 4px 10px 10px;color:var(--tx)}
-.ai-msg.typing .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--mu);margin:0 2px;animation:dot 1.4s ease infinite}
-.ai-msg.typing .dot:nth-child(2){animation-delay:.2s}
-.ai-msg.typing .dot:nth-child(3){animation-delay:.4s}
-@keyframes dot{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-6px)}}
-.ai-suggestions{padding:.6rem 1rem;display:flex;flex-wrap:wrap;gap:.4rem;border-top:1px solid var(--b1)}
-.ai-sug{font-size:.68rem;padding:.3rem .65rem;background:var(--card);border:1px solid var(--b1);border-radius:20px;cursor:pointer;color:var(--mu);transition:all .13s}
-.ai-sug:hover{border-color:var(--ic);color:var(--ic)}
-.ai-input-row{padding:.75rem 1rem;border-top:1px solid var(--b1);display:flex;gap:.5rem}
-.ai-input{flex:1;background:var(--card);border:1px solid var(--b1);border-radius:6px;padding:.55rem .8rem;color:var(--tx);font-family:var(--sans);font-size:.8rem;outline:none;resize:none;min-height:38px;max-height:120px}
-.ai-input:focus{border-color:var(--ic)}
-.ai-input::placeholder{color:var(--mu)}
-.ai-send{padding:.55rem .9rem;background:var(--ic);color:var(--bg);border:none;border-radius:6px;cursor:pointer;font-size:.9rem;transition:all .15s;flex-shrink:0}
-.ai-send:hover{background:var(--ic2)}
-.ai-send:disabled{opacity:.4;cursor:not-allowed}
-
 /* ── GLOSSARY ── */
 .gloss-wrap{max-width:900px;margin:0 auto;padding:2rem 1.5rem}
 .gloss-search{background:var(--card);border:1px solid var(--b1);border-radius:7px;padding:.6rem .9rem;display:flex;align-items:center;gap:.65rem;margin-bottom:1rem}
@@ -406,7 +369,7 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
     <div class="sn" id="sn-quiz" data-panel="quiz"><span class="sn-ico">📝</span><span class="sn-txt">Final Assessment</span><span class="sn-badge">20 Qs</span></div>
     <div class="sn" data-panel="glossary"><span class="sn-ico">📖</span><span class="sn-txt">Glossary</span></div>
   </nav>
-  <div class="oer-note" style="font-size:11px;line-height:1.5;opacity:.75;padding:12px 16px;">Free and open. Content: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">CC BY 4.0</a>. Code: MIT. Content, scenarios and answers by Rahul Sharma. <a href="https://github.com/rahulsharmars1988-netizen/lng-academy" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Source and error reports on GitHub</a>.</div>
+  <div class="oer-note" style="font-size:11px;line-height:1.5;opacity:.75;padding:12px 16px;">Free and open. Content: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">CC BY 4.0</a>. Code: MIT. © 2026 Rahul Sharma. <a href="https://github.com/rahulsharmars1988-netizen/lng-academy/blob/main/DATA-SOURCES.md" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Data sources</a> · <a href="https://github.com/rahulsharmars1988-netizen/lng-academy/blob/main/EDUCATOR-GUIDE.md" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Educator guide</a> · <a href="https://github.com/rahulsharmars1988-netizen/lng-academy/issues" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Report an error</a></div>
 </aside>
 
 <!-- ═══ MAIN ═══ -->
@@ -426,7 +389,7 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
     <div class="hero-inner">
       <div class="hero-pill"><span class="pulse"></span>Interactive · Simulation-Based · Professional Training</div>
       <h1>Learn <em>Natural Gas & LNG</em><br>through Simulation</h1>
-      <p>Eight structured modules with live physics simulations, scenario-based decision challenges, and a 20-question assessment. Built for professionals with 3 to 30 years of industry experience.</p>
+      <p>Eight structured modules with live physics simulations, scenario-based decision challenges, and a 20-question assessment. Written for university students and working professionals in energy and management.</p>
       <div class="hero-stats">
         <div class="hstat"><div class="hstat-v">8</div><div class="hstat-l">Modules</div></div>
         <div class="hstat"><div class="hstat-v">6</div><div class="hstat-l">Simulations</div></div>
@@ -449,6 +412,20 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
     <div class="mcard" onclick="go('m7')"><div class="mcard-num">MODULE 07</div><div class="mcard-icon">🏛️</div><div class="mcard-title">Government & Policy</div><div class="mcard-desc">DSO, Gas Master Plans, fiscal regimes, regulators, and capacity building.</div><div class="mcard-footer"><div class="mcard-tags"><span class="mtag">Policy</span><span class="mtag">Scenario</span></div><div class="mcard-time">~18 min</div></div></div>
     <div class="mcard" onclick="go('m8')"><div class="mcard-num">MODULE 08</div><div class="mcard-icon">🌍</div><div class="mcard-title">African Gas Markets</div><div class="mcard-desc">Supply/demand dynamics, WAGP, FSRU deployments, and the gas-to-power opportunity.</div><div class="mcard-footer"><div class="mcard-tags"><span class="mtag">Market Sim</span><span class="mtag">Strategic</span></div><div class="mcard-time">~20 min</div></div></div>
   </div>
+  <section class="prose" id="about-resource" style="padding:0 1.5rem 1.5rem;max-width:900px">
+    <h3><span class="bar"></span>About this resource</h3>
+    <p><strong>Author and subject designer:</strong> Rahul Sharma, Manager – Internal Quality Assurance Cell (IQAC), DBS Global University, Dehradun, Uttarakhand, India; former Assistant Professor, Oil &amp; Gas Management, UPES, Dehradun.</p>
+    <p><strong>How it was made:</strong> Code was written with generative AI tools; all content, scenarios, formulas and expected answers were designed by Rahul Sharma, and outputs were checked against them. In December 2026 the figures and formulas were checked against the published sources listed in <a href="https://github.com/rahulsharmars1988-netizen/lng-academy/blob/main/DATA-SOURCES.md" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">DATA-SOURCES.md</a>, and the errors found were corrected.</p>
+    <p><strong>Learning objectives.</strong> After completing the course, learners should be able to:</p>
+    <ol style="color:var(--mu);font-size:.84rem;line-height:1.8;margin:0 0 .7rem 1.2rem">
+      <li>Explain how natural gas becomes LNG and moves through the value chain, from gas processing and liquefaction at −162 °C to shipping, regasification and the end market.</li>
+      <li>Calculate an oil-indexed LNG price (P = α × JCC + β), a wellhead netback and the charter cost of a voyage, and explain take-or-pay and price review clauses.</li>
+      <li>Compare integrated, merchant and tolling project structures, and evaluate domestic gas policy choices (supply obligations, gas master plans, gas-to-power and floating import terminals) using African cases.</li>
+    </ol>
+    <p><strong>Main sources:</strong> GIIGNL / IGU LNG conversion tables; Petroleum Planning &amp; Analysis Cell (PPAC) conversion factors; QatarEnergy LNG; World Bank (West African Gas Pipeline; ESMAP); U.S. Energy Information Administration; Government of Western Australia; Panama Canal Authority; USAID Power Africa Gas Roadmap. Full list, simulation assumptions and corrections: <a href="https://github.com/rahulsharmars1988-netizen/lng-academy/blob/main/DATA-SOURCES.md" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">DATA-SOURCES.md</a>.</p>
+    <p><strong>For teachers:</strong> <a href="https://github.com/rahulsharmars1988-netizen/lng-academy/blob/main/EDUCATOR-GUIDE.md" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Educator guide</a> (a 50-minute session plan, discussion questions and how to adapt or translate). Found an error? <a href="https://github.com/rahulsharmars1988-netizen/lng-academy/issues" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Report it on GitHub</a>.</p>
+    <p><strong>Licence:</strong> © 2026 Rahul Sharma. Content licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>. Code licensed under MIT.</p>
+  </section>
 </div>
 
 <!-- ═══════════════ MODULE 1 ═══════════════ -->
@@ -680,7 +657,7 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
     <h3><span class="bar"></span>Liquefaction Process Technologies</h3>
     <p>Three main refrigeration technology families dominate global LNG production. The choice affects capital cost, energy efficiency, physical footprint, and suitability for offshore deployment.</p>
     <p><strong>APCI C3MR</strong> (Air Products Propane Pre-cooled Mixed Refrigerant) is the most widely deployed technology globally — used in Qatar, Australia, Nigeria, Malaysia, and dozens of other projects. It pre-cools the gas using a propane refrigerant loop, then completes liquefaction using a mixed refrigerant of methane, ethane, propane, and nitrogen. The propane stage is highly efficient but creates a safety consideration — propane is heavier than air and accumulates in low-lying areas if leaked, creating explosion risk.</p>
-    <p><strong>ConocoPhillips Cascade</strong> uses three separate pure refrigerant loops in sequence: propane cools to approximately −35°C, ethylene takes it to −90°C, and methane completes the liquefaction to −155°C. Each loop is simpler to control than a mixed refrigerant system. The process powers the US export facilities at Sabine Pass and Freeport LNG.</p>
+    <p><strong>ConocoPhillips Cascade</strong> uses three separate pure refrigerant loops in sequence: propane cools to approximately −35°C, ethylene takes it to −90°C, and methane completes the liquefaction to −155°C. Each loop is simpler to control than a mixed refrigerant system. The process is used at US export facilities such as Sabine Pass and Corpus Christi. (Freeport LNG, by contrast, uses Air Products' propane pre-cooled mixed refrigerant process, AP-C3MR.)</p>
     <p><strong>Shell DMR</strong> (Dual Mixed Refrigerant) uses two separate mixed refrigerant circuits — ideal for the rolling motion environment of a floating LNG (FLNG) vessel where propane storage creates additional risk. Shell's Prelude FLNG uses this approach.</p>
   </div>
 
@@ -760,7 +737,7 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
     <p>The LNG value chain stretches from underground reservoirs to the end-user's burner. It comprises eight distinct links, each requiring separate investment, expertise, and contractual frameworks. The chain only functions when all eight links operate reliably and in coordination.</p>
     <p>This interdependence creates a fundamental commercial principle: <strong>the value chain is only as strong as its weakest link.</strong> A regasification terminal not ready on time forces the first LNG cargo to be diverted to the spot market at a discount. A gas field underperforming its committed supply rates leaves a liquefaction plant running below capacity, threatening debt service ratios.</p>
     <div class="info">
-      <strong>Historical example — West Africa Gas Pipeline (WAGP):</strong> A $590 million pipeline was built connecting Nigerian gas to Ghana, Benin, and Togo. The pipeline infrastructure itself worked. But the upstream gas supply link — disrupted by Niger Delta militancy and oil field operational issues — repeatedly failed to deliver committed volumes. The result: minimal revenues from a major infrastructure investment for years. One broken link broke the whole chain.
+      <strong>Historical example — West Africa Gas Pipeline (WAGP):</strong> A 678 km pipeline, estimated by the World Bank at US$590 million, was built connecting Nigerian gas to Benin, Togo and Ghana. The pipeline infrastructure itself worked. But the upstream gas supply link — disrupted by Niger Delta militancy and oil field operational issues — repeatedly failed to deliver committed volumes. The result: minimal revenues from a major infrastructure investment for years. One broken link broke the whole chain.
     </div>
   </div>
 
@@ -812,10 +789,10 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
         </div>
       </div>
       <div class="sim-metrics">
-        <div class="sim-metric"><div class="sm-val" id="sm-flow" style="color:var(--fl)">420</div><div class="sm-lbl">Flow (mmscfd)</div></div>
-        <div class="sim-metric"><div class="sm-val" id="sm-vel" style="color:var(--ic)">9.1</div><div class="sm-lbl">Velocity (m/s)</div></div>
-        <div class="sim-metric"><div class="sm-val" id="sm-drop" style="color:var(--gd)">18</div><div class="sm-lbl">Total Press. Drop (bar)</div></div>
-        <div class="sim-metric"><div class="sm-val" id="sm-comp" style="color:var(--gn)">2</div><div class="sm-lbl">Compressor Stations</div></div>
+        <div class="sim-metric"><div class="sm-val" id="sm-flow" style="color:var(--fl)">180</div><div class="sm-lbl">Flow (mmscfd)</div></div>
+        <div class="sim-metric"><div class="sm-val" id="sm-vel" style="color:var(--ic)">4.2</div><div class="sm-lbl">Velocity (m/s)</div></div>
+        <div class="sim-metric"><div class="sm-val" id="sm-drop" style="color:var(--gd)">20</div><div class="sm-lbl">Drop per 120 km Section (bar)</div></div>
+        <div class="sim-metric"><div class="sm-val" id="sm-comp" style="color:var(--gn)">2</div><div class="sm-lbl">Booster Compressor Stations</div></div>
       </div>
       <div class="sim-info" id="si-pipe">Increasing pressure drives more gas through the pipe. A larger diameter reduces friction loss. Longer pipelines need intermediate compression stations to maintain delivery pressure.</div>
     </div>
@@ -887,8 +864,8 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
 
   <div class="prose">
     <h3><span class="bar"></span>How LNG Gets from Liquefaction to Market</h3>
-    <p>Once liquefied, LNG is loaded onto purpose-built carriers — the most technically complex commercial ships in the world. Every component that touches the cargo must operate reliably at −162°C while the ship rolls through ocean swells. The engineering challenge is maintaining cryogenic conditions at sea, 24 hours a day, for a voyage of days to weeks.</p>
-    <p>LNG carrier sizes evolved significantly over decades. The 1980s standard was approximately <strong>125,000 cubic metres (m³)</strong> of cargo capacity. Modern carriers typically range from <strong>160,000 to 180,000 m³</strong>. Qatar commissioned the world's largest class — <strong>Q-Max at 266,000 m³</strong> and Q-Flex at 216,000 m³ — optimised for the long-haul Qatar-to-Asia route. These vessels are too large for the Panama Canal.</p>
+    <p>Once liquefied, LNG is loaded onto purpose-built carriers designed to keep the cargo at cryogenic temperature for the whole voyage. Every component that touches the cargo must operate reliably at −162°C while the ship rolls through ocean swells. The engineering challenge is maintaining cryogenic conditions at sea, 24 hours a day, for a voyage of days to weeks.</p>
+    <p>LNG carrier sizes evolved significantly over decades. The 1980s standard was approximately <strong>125,000 cubic metres (m³)</strong> of cargo capacity. Modern carriers typically range from <strong>160,000 to 180,000 m³</strong>. Qatar commissioned the world's largest class — <strong>Q-Max at 266,000 m³</strong> and Q-Flex at 216,000 m³ — optimised for long-haul routes from Qatar. Q-Max vessels are too wide for the Panama Canal; Q-Flex vessels (50 m beam) have been able to transit the expanded locks since 2019.</p>
   </div>
 
   <!-- SIMULATION 5: CARRIER COMPARISON -->
@@ -922,10 +899,10 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
         </div>
       </div>
       <div class="sim-metrics">
-        <div class="sim-metric"><div class="sm-val" id="sm-cargo" style="color:var(--fl)">3.2B</div><div class="sm-lbl">Cargo (cu ft gas eq.)</div></div>
-        <div class="sim-metric"><div class="sm-val" id="sm-voydays" style="color:var(--ic)">16</div><div class="sm-lbl">Voyage Days</div></div>
-        <div class="sim-metric"><div class="sm-val" id="sm-voy$" style="color:var(--gd)">$1.2M</div><div class="sm-lbl">Voyage Charter Cost</div></div>
-        <div class="sim-metric"><div class="sm-val" id="sm-$/mmbtu" style="color:var(--gn)">$0.37</div><div class="sm-lbl">Freight $/MMBtu</div></div>
+        <div class="sim-metric"><div class="sm-val" id="sm-cargo" style="color:var(--fl)">4.2M</div><div class="sm-lbl">Cargo (MMBtu)</div></div>
+        <div class="sim-metric"><div class="sm-val" id="sm-voydays" style="color:var(--ic)">30</div><div class="sm-lbl">Round-Trip Days</div></div>
+        <div class="sim-metric"><div class="sm-val" id="sm-voy$" style="color:var(--gd)">$2.3M</div><div class="sm-lbl">Round-Trip Charter Cost</div></div>
+        <div class="sim-metric"><div class="sm-val" id="sm-$/mmbtu" style="color:var(--gn)">$0.54</div><div class="sm-lbl">Charter $/MMBtu (excl. fuel, port fees)</div></div>
       </div>
       <div class="sim-info" id="si-ship">Larger carriers spread fixed charter costs across more cargo, reducing freight cost per MMBtu. The economic breakeven charter rate for a newbuild ($200–250M) is approximately $80,000–100,000/day — far above spot rates in 2016–17.</div>
     </div>
@@ -934,9 +911,9 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
   <div class="prose">
     <h3><span class="bar"></span>Containment Systems</h3>
     <p>Two main containment technologies compete in the LNG carrier market. <strong>Moss Rosenberg</strong> uses large independent spherical aluminium tanks that protrude above the deck — highly visible, self-supporting, and robust, but limiting cargo capacity relative to hull size. <strong>GTT Membrane</strong> (Mark III or NO96 systems) uses thin corrugated stainless steel or invar membranes bonded to an insulated box structure integrated into the ship's hull — maximising cargo volume but requiring precise structural integrity. The global fleet shifted heavily toward membrane technology through the 2000s.</p>
-    <h3><span class="bar"></span>FSRU — The Game Changer for Emerging Markets</h3>
+    <h3><span class="bar"></span>FSRU: A Faster Route for Emerging Markets</h3>
     <p>A <strong>Floating Storage and Regasification Unit (FSRU)</strong> is either a purpose-built or converted LNG carrier that stores LNG and regasifies it onboard, sending pipeline-quality gas ashore via a flexible riser or jetty connection. For emerging import markets, FSRUs transformed the economics of LNG access.</p>
-    <p>A permanent onshore import terminal takes 4–5 years to build and costs $500M–$1B+. An FSRU can be deployed in 12–18 months and costs $150–300M in total charter or purchase cost. It can be relocated if market conditions change. Ghana's deployment of the Golar Spirit FSRU at Tema to supply gas-fired power plants is a real-world example that helped address the country's power crisis.</p>
+    <p>A permanent onshore import terminal takes 4–5 years to build and costs $500M–$1B+. An FSRU can be deployed in 12–18 months and costs $150–300M in total charter or purchase cost. It can be relocated if market conditions change. Ghana's Tema LNG terminal is a real-world example of the floating route: instead of a permanent onshore terminal it uses a floating regasification unit (Torman) with a separate floating storage vessel (Vasant), sized at about 1.7 million tonnes of LNG a year.</p>
   </div>
 
   <div class="kc" id="kc4-1">
@@ -1007,7 +984,7 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
     <h3><span class="bar"></span>How LNG is Priced</h3>
     <p>LNG pricing is not uniform globally — it varies by market, contract vintage, and indexation method. Three major reference pricing systems exist.</p>
     <p>In Asia, the dominant method is <strong>oil-indexed pricing</strong> tied to the Japan Crude Cocktail (JCC) — the average import crude oil price into Japan. The formula is P = α × JCC + β, where α (the slope, typically 12–14%) represents the ratio of LNG to oil value, and β is a base constant adjustment.</p>
-    <p>In the US, gas-on-gas competition prevails — LNG export contracts from Sabine Pass and other US terminals are priced as <strong>Henry Hub + liquefaction fee</strong>, typically adding $2.50–3.50/MMBtu above Henry Hub spot price.</p>
+    <p>In the US, gas-on-gas competition prevails — LNG export contracts from Sabine Pass and other US terminals are priced as <strong>Henry Hub + liquefaction fee</strong>: commonly 115% of the Henry Hub price (the extra 15% covers plant fuel and losses) plus a fixed liquefaction fee, typically about $2.80–3.50/MMBtu in published contracts.</p>
     <p>In Europe, pricing is increasingly tied to <strong>NBP (UK National Balancing Point)</strong> or TTF (Netherlands Title Transfer Facility) hub prices, with LNG competing against Russian pipeline gas.</p>
   </div>
 
@@ -1055,19 +1032,18 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
           </div>
         </div>
         <div class="price-result">
-          <div style="font-size:.62rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu);margin-bottom:.4rem">Delivered LNG Price (FOB Destination)</div>
-          <div class="pr-main" id="pr-main">$9.82</div>
+          <div style="font-size:.62rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu);margin-bottom:.4rem">Delivered LNG Price (DES, delivered ex-ship)</div>
+          <div class="pr-main" id="pr-main">$10.22</div>
           <div class="pr-label">$/MMBtu</div>
           <div class="pr-breakdown">
             <div class="pb"><span class="k">Oil component (α × JCC)</span><span class="v" id="pb-oil">$9.72</span></div>
             <div class="pb"><span class="k">Base constant (β)</span><span class="v" id="pb-beta">+$0.50</span></div>
-            <div class="pb"><span class="k">= FOB LNG Price</span><span class="v" id="pb-fob">$10.22</span></div>
+            <div class="pb"><span class="k">= DES contract price</span><span class="v" id="pb-fob">$10.22</span></div>
             <div style="height:1px;background:var(--b1);margin:.3rem 0"></div>
             <div class="pb"><span class="k">– Shipping cost</span><span class="v" id="pb-ship">–$1.20</span></div>
-            <div class="pb"><span class="k">– Regas cost</span><span class="v">–$0.35</span></div>
             <div class="pb"><span class="k">– Liquefaction cost</span><span class="v" id="pb-liqc">–$2.80</span></div>
             <div class="pb"><span class="k">– Processing cost</span><span class="v">–$0.25</span></div>
-            <div class="pb total" id="pb-nb"><span class="k">Wellhead Netback</span><span class="v">$5.62</span></div>
+            <div class="pb total" id="pb-nb"><span class="k">Wellhead Netback</span><span class="v">$5.97</span></div>
           </div>
           <div style="margin-top:.75rem;font-size:.7rem;color:var(--mu);line-height:1.6" id="pr-scurve">S-Curve status: within normal range</div>
         </div>
@@ -1077,16 +1053,16 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
 
   <div class="kc" id="kc5-1">
     <div class="kc-head"><span class="tag check">Knowledge Check</span><span class="kc-num">Q 1 of 2</span></div>
-    <div class="kc-q">Two LNG buyers are negotiating SPA slope with the same seller. Buyer A agrees α = 0.12, Buyer B agrees α = 0.14. At a JCC of $80/bbl with β = $0.50, what is the annual financial difference if each buys 3 MTPA (~148M MMBtu/year)?</div>
+    <div class="kc-q">Two LNG buyers are negotiating SPA slope with the same seller. Buyer A agrees α = 0.12, Buyer B agrees α = 0.14. At a JCC of $80/bbl with β = $0.50, what is the annual financial difference if each buys 3 MTPA (~156M MMBtu/year at 52 MMBtu per tonne)?</div>
     <div class="kc-opts">
-      <button class="kopt" onclick="KC('kc5-1',this,false,'Let\'s recalculate. At JCC $80: Buyer A price = 0.12×80+0.50 = $10.10. Buyer B price = 0.14×80+0.50 = $11.70. Difference per MMBtu = $1.60. Annual = $1.60 × 148M = $236.8M.')">
-        <span class="kopt-l">A</span>About $48 million per year
+      <button class="kopt" onclick="KC('kc5-1',this,false,'Let\'s recalculate. At JCC $80: Buyer A price = 0.12×80+0.50 = $10.10. Buyer B price = 0.14×80+0.50 = $11.70. Difference per MMBtu = $1.60. Annual = $1.60 × 156M = $249.6M.')">
+        <span class="kopt-l">A</span>About $50 million per year
       </button>
-      <button class="kopt" onclick="KC('kc5-1',this,true,'Correct. Buyer A at α=0.12: P = 0.12×80+0.50 = $10.10/MMBtu. Buyer B at α=0.14: P = 0.14×80+0.50 = $11.70/MMBtu. Difference = $1.60/MMBtu × 148 million MMBtu/year = $236.8 million/year. This is why slope is the most commercially sensitive variable in any LNG SPA negotiation — a 2% difference translates to hundreds of millions of dollars annually.')">
-        <span class="kopt-l">B</span>About $237 million per year — a 2% slope difference is commercially enormous
+      <button class="kopt" onclick="KC('kc5-1',this,true,'Correct. Buyer A at α=0.12: P = 0.12×80+0.50 = $10.10/MMBtu. Buyer B at α=0.14: P = 0.14×80+0.50 = $11.70/MMBtu. Difference = $1.60/MMBtu × 156 million MMBtu/year = $249.6 million/year. This is why slope is the most commercially sensitive variable in any LNG SPA negotiation — a 2% difference translates to hundreds of millions of dollars annually.')">
+        <span class="kopt-l">B</span>About $250 million per year — a 2% slope difference is commercially enormous
       </button>
       <button class="kopt" onclick="KC('kc5-1',this,false,'Check the arithmetic. Difference per MMBtu = (0.14-0.12)×80 = $1.60, not $3.20.')">
-        <span class="kopt-l">C</span>About $474 million per year
+        <span class="kopt-l">C</span>About $500 million per year
       </button>
       <button class="kopt" onclick="KC('kc5-1',this,false,'The slope difference creates a straightforward arithmetic difference — it is not zero. Even a 1% slope change at $80/bbl creates $0.80/MMBtu difference.')">
         <span class="kopt-l">D</span>Zero — both buyers pay the same because the base constant β is identical
@@ -1242,7 +1218,7 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
     <p>These roles can create tension. As resource steward, the government wants maximum domestic benefit, low domestic gas prices, and strong local content requirements. As a commercial participant, it wants bankable project economics and creditworthy partners. Balancing these objectives is the central challenge of gas sector governance.</p>
     <h3><span class="bar"></span>Domestic Supply Obligation (DSO)</h3>
     <p>A DSO is a regulatory instrument requiring gas producers to allocate a minimum percentage of their production to the domestic market before any gas can be exported. The rationale is straightforward: a country's citizens should benefit from their own natural resources before those resources are shipped abroad.</p>
-    <p>Real examples: Nigeria requires all operators to meet a minimum domestic gas obligation for power generation. Israel reserves 60% of its offshore gas for domestic use. Egypt mandates 30% domestic allocation. Western Australia requires 15% of all gas produced in the state to remain onshore.</p>
+    <p>Real examples: Nigeria requires all operators to meet a minimum domestic gas obligation for power generation. Israel's 2013 cabinet decision reserved about 60% of its gas for domestic use and capped exports at about 40%. Western Australia requires LNG exporters to reserve gas equal to 15% of their LNG production for the domestic market.</p>
     <div class="highlight">
       <strong>DSO Trade-offs:</strong> A well-designed DSO stimulates domestic market development and ensures energy security. A poorly designed DSO — particularly one setting domestic prices below production cost — discourages investment, causes gas shortages, and can make the entire development unfinanceable. Getting the domestic price mechanism right is as important as setting the percentage.
     </div>
@@ -1326,10 +1302,10 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
   </div>
   <div class="prose">
     <h3><span class="bar"></span>Africa at a Crossroads</h3>
-    <p>Sub-Saharan Africa faces a paradox: some of the world's largest gas reserves discovered in the 21st century sit in countries where hundreds of millions of people have no reliable electricity. Mozambique and Tanzania together have discovered over <strong>250 trillion cubic feet (TCF)</strong> of offshore gas — enough to supply the entire EU for over 15 years. Yet domestic electricity access rates remain among the lowest globally.</p>
+    <p>Sub-Saharan Africa faces a paradox: some of the world's largest gas reserves discovered in the 21st century sit in countries where hundreds of millions of people have no reliable electricity. Mozambique (about 148 TCF of recoverable gas discovered) and Tanzania (about 57 TCF) together hold roughly <strong>200 trillion cubic feet (TCF)</strong> of discovered gas, most of it offshore. Yet domestic electricity access rates remain among the lowest globally.</p>
     <p>The challenge is connecting these molecules to domestic demand while also generating the export revenue needed to finance their development in the first place. An LNG export project requires a world-scale gas field and creditworthy international buyers. A domestic gas market requires infrastructure, local buyers with credit, and a regulatory framework — none of which exists overnight.</p>
     <h3><span class="bar"></span>The Gas-to-Power Opportunity</h3>
-    <p>Power generation is the natural first domestic market for new gas discoveries in Africa. The demand is massive, the technology is proven, and the utility company (even if government-owned) can provide a PPA that lenders accept as a bankable offtake. The US Power Africa initiative estimated that achieving 30,000 MW of additional power generation in sub-Saharan Africa by 2030 would require approximately 5.5 BCF/day of additional gas supply.</p>
+    <p>Power generation is the natural first domestic market for new gas discoveries in Africa. The demand is massive, the technology is proven, and the utility company (even if government-owned) can provide a PPA that lenders accept as a bankable offtake. The US Power Africa Gas Roadmap set out a plan for up to 16,000 MW of additional gas-fired generation in sub-Saharan Africa by 2030. As a rule of thumb, 1 GW of combined-cycle gas generation running at full load uses about 0.16 BCF/day of gas.</p>
     <div class="highlight">
       <strong>The FSRU solution for Africa:</strong> Several West African nations — Ghana, Ivory Coast, Senegal, and Benin — have used FSRUs to rapidly establish LNG import terminals, enabling gas-fired power generation without waiting for large domestic gas field development. This is particularly relevant where domestic gas supply is unreliable or constrained by pipeline disruptions.
     </div>
@@ -1347,8 +1323,8 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
       <div class="sim-row">
         <div class="sim-ctrl">
           <div class="ctrl-lbl">Domestic Gas Production (BCF/day)</div>
-          <input type="range" class="gold" id="sl-dom" min="0" max="5" value="1.5" step=".1" oninput="updateMarket()">
-          <div class="ctrl-val" id="v-dom">1.5 BCF/d</div>
+          <input type="range" class="gold" id="sl-dom" min="0" max="3" value="0.6" step=".1" oninput="updateMarket()">
+          <div class="ctrl-val" id="v-dom">0.6 BCF/d</div>
         </div>
         <div class="sim-ctrl">
           <div class="ctrl-lbl">LNG Import Volume (MTPA)</div>
@@ -1362,12 +1338,12 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
         </div>
       </div>
       <div class="sim-metrics">
-        <div class="sim-metric"><div class="sm-val" id="sm-supply" style="color:var(--gn)">2.1</div><div class="sm-lbl">Total Supply (BCF/d)</div></div>
-        <div class="sim-metric"><div class="sm-val" id="sm-demand" style="color:var(--fl)">2.5</div><div class="sm-lbl">Power Demand (BCF/d)</div></div>
-        <div class="sim-metric"><div class="sm-val" id="sm-gap" style="color:var(--rd)">-0.4</div><div class="sm-lbl">Supply Gap (BCF/d)</div></div>
-        <div class="sim-metric"><div class="sm-val" id="sm-elect" style="color:var(--ic)">4.2</div><div class="sm-lbl">MW Achievable</div></div>
+        <div class="sim-metric"><div class="sm-val" id="sm-supply" style="color:var(--gn)">0.9</div><div class="sm-lbl">Total Supply (BCF/d)</div></div>
+        <div class="sim-metric"><div class="sm-val" id="sm-demand" style="color:var(--fl)">0.8</div><div class="sm-lbl">Power Demand (BCF/d)</div></div>
+        <div class="sim-metric"><div class="sm-val" id="sm-gap" style="color:var(--gn)">+0.1</div><div class="sm-lbl">Supply Gap (BCF/d)</div></div>
+        <div class="sim-metric"><div class="sm-val" id="sm-elect" style="color:var(--ic)">4.2</div><div class="sm-lbl">GW Achievable</div></div>
       </div>
-      <div class="sim-info" id="si-market">Increase domestic production or LNG imports to close the supply gap. Each GW of gas-fired generation requires approximately 0.5 BCF/day of gas supply.</div>
+      <div class="sim-info" id="si-market">Increase domestic production or LNG imports to close the supply gap. Each GW of combined-cycle gas generation at full load uses about 0.16 BCF/day of gas.</div>
     </div>
   </div>
 
@@ -1425,7 +1401,7 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
         <div class="sc-choice" onclick="SC('sc8','pipeline')"><strong>C. Build Pipeline from Nigeria</strong><br><span style="font-size:.74rem;color:var(--mu)">Extend WAGP — 2–3 years, depends on Nigeria supply reliability</span></div>
         <div class="sc-choice" onclick="SC('sc8','coal')"><strong>D. Build Coal Power Plants</strong><br><span style="font-size:.74rem;color:var(--mu)">Fuel independent, 3–4 years, $400M+, 40-year lock-in</span></div>
       </div>
-      <div class="sc-fb good" id="sc8-fsru">✅ <strong>Best choice for this situation.</strong> Ghana actually did this — the Golar Spirit FSRU was deployed at Tema. At $2M/day in blackout losses, delaying 12 months costs $730M — more than the FSRU itself. The FSRU is the only solution that fits both the 18-month timeline and the $300M budget. It can be returned or upgraded to a permanent terminal once market volumes justify the larger investment. This is exactly the "FSRU as bridge" strategy.</div>
+      <div class="sc-fb good" id="sc8-fsru">✅ <strong>Best choice for this situation.</strong> Ghana took the floating route: the Tema LNG terminal uses a floating regasification unit and a separate floating storage vessel instead of a permanent onshore terminal. At $2M/day in blackout losses, delaying 12 months costs $730M — more than the FSRU itself. The FSRU is the only solution that fits both the 18-month timeline and the $300M budget. It can be returned or upgraded to a permanent terminal once market volumes justify the larger investment. This is exactly the "FSRU as bridge" strategy.</div>
       <div class="sc-fb bad" id="sc8-onshore">⚠️ <strong>Wrong timeline and budget.</strong> An onshore terminal takes 4–5 years (Ghana loses another $3.65B in blackout costs during construction) and costs $600M+ (exceeds budget). The right solution for the immediate crisis — but the right long-term solution once FSRU proves out the market volumes.</div>
       <div class="sc-fb bad" id="sc8-pipeline">⚠️ <strong>High dependency risk.</strong> Nigeria's WAGP supply has historically been unreliable due to upstream disruptions. Ghana has already experienced this pain. Building additional infrastructure that depends on the same unreliable supply source compounds the risk without solving the fundamental problem. A diversified import solution (FSRU) is more resilient.</div>
       <div class="sc-fb bad" id="sc8-coal">⚠️ <strong>Technology lock-in risk.</strong> Coal plants take 3–4 years to build, missing the 18-month window. They also create a 40-year carbon-intensive infrastructure commitment that conflicts with climate commitments and ESG financing constraints. Gas remains Ghana's best bridge fuel given its domestic resources.</div>
@@ -1490,33 +1466,6 @@ input[type=range].gold::-webkit-slider-thumb{background:var(--gd)}
 </div><!-- /main -->
 </div><!-- /wrap -->
 
-<!-- ═══ AI TUTOR DRAWER ═══ -->
-<div id="ai-drawer">
-  <div class="ai-head">
-    <div class="ai-avatar">🤖</div>
-    <div class="ai-head-text">
-      <div class="ai-head-name">LNG AI Tutor</div>
-    </div>
-    <button class="ai-close" onclick="toggleAI()">✕</button>
-  </div>
-  <div class="ai-ctx" id="ai-ctx">📚 Current topic: <span id="ai-topic">Natural Gas & LNG</span></div>
-  <div class="ai-msgs" id="ai-msgs">
-    <div class="ai-msg bot">Hello! I'm your LNG Academy tutor. I can explain any concept from the course in depth — liquefaction physics, pricing formulas, project structures, African gas markets, or anything else. What would you like to understand better?</div>
-  </div>
-  <div class="ai-suggestions" id="ai-sugs">
-    <span class="ai-sug" onclick="askAI('Explain the difference between associated and non-associated gas')">Associated vs non-associated gas</span>
-    <span class="ai-sug" onclick="askAI('How does the C3MR liquefaction process work step by step?')">How C3MR works</span>
-    <span class="ai-sug" onclick="askAI('What is a take-or-pay clause and why does it enable project finance?')">Take-or-pay explained</span>
-    <span class="ai-sug" onclick="askAI('Compare integrated, merchant and tolling LNG structures')">Compare LNG structures</span>
-    <span class="ai-sug" onclick="askAI('Why did global LNG markets oversupply in 2016-2020?')">2016 oversupply causes</span>
-    <span class="ai-sug" onclick="askAI('What is netback pricing and how do I calculate wellhead value?')">Netback calculation</span>
-  </div>
-  <div class="ai-input-row">
-    <textarea class="ai-input" id="ai-input" placeholder="Ask about any LNG concept..." rows="1" onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendAI()}"></textarea>
-    <button class="ai-send" id="ai-send" onclick="sendAI()">➤</button>
-  </div>
-</div>
-
 <!-- TOAST -->
 <div id="toast"><div class="toast-icon" id="toast-icon">⭐</div><div class="toast-text" id="toast-text"><strong>+50 XP</strong> · Great work!</div></div>
 
@@ -1536,7 +1485,6 @@ function go(id){
   const titles={home:'Dashboard',m1:'Module 1: What is Natural Gas?',m2:'Module 2: Liquefaction Science',m3:'Module 3: LNG Value Chain',m4:'Module 4: Shipping & Carriers',m5:'Module 5: Pricing & Contracts',m6:'Module 6: Project Structures',m7:'Module 7: Government & Policy',m8:'Module 8: African Gas Markets',quiz:'Final Assessment',glossary:'Glossary'};
   document.getElementById('tbTitle').textContent='LNG Academy — '+(titles[id]||id);
   S.curPanel=id;
-  document.getElementById('ai-topic').textContent=titles[id]||'Natural Gas & LNG';
   // Panel inits
   if(id==='m2')setTimeout(()=>{initMolSim();updateMol()},120);
   if(id==='m3')setTimeout(()=>{initChain();initPipeSim();updatePipe()},120);
@@ -1868,16 +1816,25 @@ function updatePipe(){
   document.getElementById('v-pres').textContent=pres+' bar';
   document.getElementById('v-diam').textContent=diamLabels[diam]||diam+'"';
   document.getElementById('v-len').textContent=len+' km';
-  const flow=Math.round(pres*diam*4.2);
-  const vel=(pres*.17).toFixed(1);
-  const drop=Math.round(len*.06*(5/diam)*(pres<50?1.4:1));
-  const comp=Math.max(0,Math.ceil((drop-20)/25));
+  // Weymouth equation (US field units). Assumptions, stated in DATA-SOURCES.md:
+  // compressor stations every 120 km, each restoring pressure by a ratio of 1.4;
+  // gas specific gravity 0.6, flowing temperature 60 F, Z = 0.9, efficiency 0.92;
+  // inside diameter = nominal size minus 1 inch.
+  const nps=[0,12,16,20,24,30][diam], idIn=nps-1;
+  const SEC_KM=120, RATIO=1.4, G=0.6, TF=520, Z=0.9, E=0.92, TB=520, PB=14.73;
+  const p1=pres*14.5038+14.7, p2=p1/RATIO, secMi=SEC_KM*0.621371;
+  const qScfd=433.5*E*(TB/PB)*Math.sqrt((p1*p1-p2*p2)/(G*TF*secMi*Z))*Math.pow(idIn,2.667);
+  const flow=Math.round(qScfd/1e6);
+  const actualCfs=qScfd*(PB/p1)*Z*(TF/TB)/86400, areaFt2=Math.PI*Math.pow(idIn/12,2)/4;
+  const vel=(actualCfs/areaFt2*0.3048).toFixed(1);
+  const drop=Math.round(pres-pres/RATIO);
+  const comp=Math.max(0,Math.ceil(len/SEC_KM)-1);
   document.getElementById('sm-flow').textContent=flow;
   document.getElementById('sm-vel').textContent=vel;
   document.getElementById('sm-drop').textContent=drop;
   document.getElementById('sm-comp').textContent=comp;
   document.getElementById('si-pipe').innerHTML=
-    comp>4?'<strong style="color:var(--rd)">⚠️ Many compressor stations needed:</strong> High pressure drop over this distance requires frequent re-compression. Consider a larger diameter pipe to reduce friction losses.':
+    comp>4?'<strong style="color:var(--rd)">⚠️ Many compressor stations needed:</strong> Over this distance the gas must be re-compressed every 120 km or so. Each station adds capital cost and burns gas as fuel. A larger diameter does not remove stations, but it moves more gas through each one.':
     pres<30?'<strong style="color:var(--gd)">ℹ️ Low pressure:</strong> Flow rates are limited. Inlet pressure is the primary driver of throughput — higher pressure = more gas moved per unit time.':
     '<strong style="color:var(--gn)">✅ Efficient configuration:</strong> Good pressure/diameter balance for this pipeline length. '+comp+' compressor station'+(comp!==1?'s':'')+' needed to maintain delivery pressure.';
 }
@@ -1935,19 +1892,21 @@ function drawShip(){
 }
 function updateShip(){
   drawShip();
-  const carriers={standard:{cap:125000,mmcf:4.4},modern:{cap:174000,mmcf:6.1},qflex:{cap:216000,mmcf:7.6},qmax:{cap:266000,mmcf:9.4}};
+  const carriers={standard:{cap:125000},modern:{cap:174000},qflex:{cap:216000},qmax:{cap:266000}};
+  const MMBTU_PER_M3=24.02;// GIIGNL/IGU conversion table
   const type=document.getElementById('sl-carrier')?.value||'modern';
   const car=carriers[type];
   const voyage=parseInt(document.getElementById('sl-voyage')?.value||6000);
   const charter=parseInt(document.getElementById('sl-charter')?.value||75000);
   document.getElementById('v-voyage').textContent=voyage.toLocaleString()+' nm';
   document.getElementById('v-charter').textContent='$'+charter.toLocaleString()+'/day';
-  const days=Math.round(voyage/420);
-  const voyageCost=charter*days;
-  const mmcf=car.mmcf*1000;// MMBtu approx
-  const frPerMMBtu=(voyageCost/mmcf/1000).toFixed(2);
-  document.getElementById('sm-cargo').textContent=(car.mmcf).toFixed(1)+'B';
-  document.getElementById('sm-voydays').textContent=days;
+  const days=Math.round(voyage/420);// about 17.5 knots
+  const rtDays=2*days+2;// laden + ballast legs, plus about 2 days in port
+  const voyageCost=charter*rtDays;
+  const cargoMMBtu=car.cap*MMBTU_PER_M3;
+  const frPerMMBtu=(voyageCost/cargoMMBtu).toFixed(2);
+  document.getElementById('sm-cargo').textContent=(cargoMMBtu/1e6).toFixed(1)+'M';
+  document.getElementById('sm-voydays').textContent=rtDays;
   document.getElementById('sm-voy$').textContent='$'+(voyageCost/1000000).toFixed(1)+'M';
   document.getElementById('sm-$/mmbtu').textContent='$'+frPerMMBtu;
   const breakeven=charter>100000;
@@ -1972,9 +1931,9 @@ function updatePrice(){
   const oil=slope*jcc;
   let fob=oil+beta;
   let scurve='within normal range';
-  if(fob>18){fob=18;scurve='⚠️ Ceiling (S-Curve) HIT — buyer protection capped price at $18/MMBtu'}
-  if(fob<4){fob=4;scurve='⚠️ Floor (S-Curve) HIT — seller protection floored price at $4/MMBtu'}
-  const netback=fob-liqc-shipc-0.35-0.25;
+  if(fob>18){fob=18;scurve='⚠️ Ceiling reached: price held at $18/MMBtu (simplified S-curve; real S-curves flatten the slope rather than fix the price)'}
+  if(fob<4){fob=4;scurve='⚠️ Floor reached: price held at $4/MMBtu (simplified S-curve)'}
+  const netback=fob-liqc-shipc-0.25;// regasification is paid by the buyer after delivery, so it is not deducted
   document.getElementById('pr-main').textContent='$'+fob.toFixed(2);
   document.getElementById('pr-main').style.color=netback<0?'var(--rd)':'var(--gd)';
   document.getElementById('pb-oil').textContent='$'+oil.toFixed(2);
@@ -2002,14 +1961,14 @@ function drawMarket(){
   const W=c.width,H=c.height;
   marketCtx.clearRect(0,0,W,H);
   marketCtx.fillStyle='#060912';marketCtx.fillRect(0,0,W,H);
-  const dom=parseFloat(document.getElementById('sl-dom')?.value||1.5);
+  const dom=parseFloat(document.getElementById('sl-dom')?.value||0.6);
   const imp=parseFloat(document.getElementById('sl-imp')?.value||2);
   const pwr=parseFloat(document.getElementById('sl-pwr')?.value||5);
-  const impBcf=imp*0.365/365*1000;// rough MTPA to BCF/d
+  const impBcf=imp*48/365;// 1 MTPA of LNG is about 48 BCF of gas a year (ESMAP/World Bank)
   const totalSup=dom+impBcf;
-  const pwrDem=pwr*0.5;
+  const pwrDem=pwr*0.16;// 1 GW CCGT at full load, heat rate about 7,000 Btu/kWh
   const gap=totalSup-pwrDem;
-  const maxV=Math.max(totalSup,pwrDem,8)*1.2;
+  const maxV=Math.max(totalSup,pwrDem,3)*1.2;
   const bW=80,gap2=40,startX=W*.15;
   const bars=[
     {label:'Domestic Gas',val:dom,col:'#FFD060'},
@@ -2059,11 +2018,11 @@ function drawMarket(){
   document.getElementById('sm-demand').style.color='var(--fl)';
   document.getElementById('sm-gap').textContent=(gap>=0?'+':'')+gap.toFixed(1);
   document.getElementById('sm-gap').style.color=gap>=-0.05?'var(--gn)':'var(--rd)';
-  document.getElementById('sm-elect').textContent=Math.min(pwr,totalSup/0.5).toFixed(1);
+  document.getElementById('sm-elect').textContent=Math.min(pwr,totalSup/0.16).toFixed(1);
   document.getElementById('si-market').innerHTML=
     gap<-0.5?'<strong style="color:var(--rd)">⚠️ Supply shortfall:</strong> Increase domestic production or import more LNG to close the gap. Power plants will run below capacity.':
     gap>2?'<strong style="color:var(--gd)">ℹ️ Supply surplus:</strong> Excess gas can serve industrial users, residential distribution, or support increased power exports to neighbouring countries.':
-    '<strong style="color:var(--gn)">✅ Approximate balance:</strong> Supply meets power demand. Each additional GW of gas-fired generation requires approximately 0.5 BCF/day of additional gas supply.';
+    '<strong style="color:var(--gn)">✅ Approximate balance:</strong> Supply meets power demand. Each additional GW of combined-cycle gas generation at full load needs about 0.16 BCF/day of gas.';
 }
 function updateMarket(){
   document.getElementById('v-dom').textContent=parseFloat(document.getElementById('sl-dom').value).toFixed(1)+' BCF/d';
@@ -2075,7 +2034,7 @@ function updateMarket(){
 /* ═════════════ QUIZ ═════════════ */
 const Qs=[
   {q:"At atmospheric pressure, methane liquefies at approximately:",opts:["−82°C","−120°C","−162°C","−200°C"],c:2,e:"Methane's boiling point is −161.5°C at 1 atm. LNG plants target −162°C, just below this point, to maintain liquid state at atmospheric pressure. This temperature is maintained throughout storage and shipping."},
-  {q:"LNG occupies approximately what fraction of its volume as gas?",opts:["1/10th","1/60th","1/200th","1/600th"],c:3,e:"LNG is 1/600th the volume of natural gas in its gaseous state. This 600:1 ratio makes transoceanic gas transport economical — a single Q-Max carrier holds the equivalent of 9.4 billion cubic feet of gas."},
+  {q:"LNG occupies approximately what fraction of its volume as gas?",opts:["1/10th","1/60th","1/200th","1/600th"],c:3,e:"LNG is 1/600th the volume of natural gas in its gaseous state. This 600:1 ratio makes transoceanic gas transport economical — a single Q-Max carrier (266,000 m³) holds the equivalent of about 5.5 billion cubic feet of gas."},
   {q:"Which stage of the LNG value chain is typically the most capital-intensive?",opts:["Exploration & Production","Gas Processing","Liquefaction","Regasification"],c:2,e:"Liquefaction is the most expensive link — a world-scale onshore plant costs $10–30+ billion. The cryogenic equipment, refrigerant compressors, multiple trains, and utility systems account for this cost concentration."},
   {q:"In an oil-indexed LNG SPA with α=0.135 and β=0.50, what is the price when JCC = $80/bbl?",opts:["$10.30/MMBtu","$11.30/MMBtu","$12.50/MMBtu","$9.80/MMBtu"],c:1,e:"P = 0.135 × 80 + 0.50 = 10.80 + 0.50 = $11.30/MMBtu. The formula P = α × JCC + β is the foundation of Asian LNG pricing. The slope (α) is the most commercially negotiated variable."},
   {q:"A take-or-pay clause in an LNG SPA means the buyer:",opts:["May take delivery at any price agreed on the day","Must pay for minimum contracted volume even if they don't lift the cargo","Takes physical delivery only if the price is favourable","Or the seller can pay a penalty for non-delivery"],c:1,e:"Take-or-pay requires the buyer to pay for the minimum contracted quantity (typically 80–90% of ACQ) whether or not they take physical delivery. This contractual cash flow guarantee is what makes billion-dollar project finance possible."},
@@ -2086,10 +2045,10 @@ const Qs=[
   {q:"Mercury removal is required before LNG liquefaction because:",opts:["Mercury raises the freezing point of methane above −162°C","Mercury corrodes aluminium heat exchangers in the liquefaction cold boxes","Mercury levels above 50 ppb are illegal in all LNG export regulations","Mercury causes pipeline embrittlement in the gas transmission system"],c:1,e:"Even parts-per-billion concentrations of mercury attack the aluminium cryogenic heat exchangers (cold boxes) central to all main liquefaction processes. This causes metal embrittlement and catastrophic equipment failure. Mercury removal beds (activated carbon or sulphur-impregnated media) are mandatory."},
   {q:"Approximately how many proven TCF of gas reserves are needed to underpin a single 5 MTPA LNG train for 20 years?",opts:["~2 TCF","~4 TCF","~8 TCF","~15 TCF"],c:2,e:"The industry rule of thumb is ~8 TCF of proven reserves for a 5 MTPA train over 20 years of plateau production. The volume must support not just the contracted LNG but also domestic obligations, field decline, and a buffer for reserve uncertainty."},
   {q:"What is the primary advantage of a Merchant LNG structure over an Integrated structure?",opts:["The LNG plant is more efficient when upstream and downstream are the same entity","Multiple upstream sources from different concessions can be aggregated, and non-upstream investors (including the government NOC) can hold plant equity","The gas transfer price is automatically set at fair market value without negotiation","Tolling customers take all commodity risk, protecting the plant's revenue"],c:1,e:"Merchant structures allow a separate LNG plant company to aggregate gas from multiple upstream concessions — each with different ownership — and sell LNG under its own SPAs. This enables government NOC equity in the plant separate from upstream stakes, and allows financial investors to participate in the downstream without upstream exposure."},
-  {q:"Q-Max LNG carriers cannot transit the Panama Canal because:",opts:["Qatari LNG is subject to trade sanctions restricting Canal access","Their beam (width) exceeds the physical dimensions of the Canal locks","The Panama Canal authority prohibits LNG cargoes for safety reasons","The voyage distance makes Canal transit commercially uneconomical"],c:1,e:"Q-Max vessels have a beam of approximately 53 metres and draught of 12 metres — exceeding the New Panama Canal locks (maximum 49m beam). Q-Max carriers were specifically designed for the direct Qatar-to-Asia route and were never intended for Canal transit."},
+  {q:"Q-Max LNG carriers cannot transit the Panama Canal because:",opts:["Qatari LNG is subject to trade sanctions restricting Canal access","Their beam (width) exceeds the physical dimensions of the Canal locks","The Panama Canal authority prohibits LNG cargoes for safety reasons","The voyage distance makes Canal transit commercially uneconomical"],c:1,e:"Q-Max vessels have a beam of approximately 53 metres and draught of 12 metres — exceeding the beam limit of the expanded Panama Canal locks (51.25 m since 2018). The slightly narrower Q-Flex class (50 m) has transited since 2019. Q-Max carriers were specifically designed for the direct Qatar-to-Asia route and were never intended for Canal transit."},
   {q:"An FSRU differs from a conventional LNG import terminal in that:",opts:["It stores gas underground rather than in above-ground tanks","It is a vessel that can store LNG and regasify it onboard, deployable in 12–18 months vs 4–5 years for an onshore terminal","It uses a different chemical process to convert LNG back to gas","It is exclusively used for LNG export, not import"],c:1,e:"An FSRU is a floating vessel (converted or purpose-built) that stores LNG and regasifies it onboard, sending pipeline gas ashore via a flexible riser or jetty connection. The key advantages: faster deployment, lower capital cost, and relocatability — making it the preferred first-LNG-import solution for emerging markets."},
   {q:"In the LNG project development sequence, FEED stands for:",opts:["Final Equipment Engineering Document","Front End Engineering Design","Feasibility Evaluation and Economic Determination","Field Engineering and Environmental Due Diligence"],c:1,e:"FEED (Front End Engineering Design) is the detailed engineering phase preceding FID. It takes 12–18 months and costs $40–80M. FEED produces the technical package used for EPC contractor bidding and reduces cost estimate uncertainty to ±15–25%."},
-  {q:"Mozambique and Tanzania together have discovered approximately how much offshore natural gas?",opts:["~25 TCF","~80 TCF","~250 TCF","~500 TCF"],c:2,e:"Mozambique's Rovuma Basin holds 200+ TCF and Tanzania has 57+ TCF offshore — together over 250 TCF. These are among the largest gas discoveries of the 21st century, sufficient to transform both countries' economies if developed effectively."},
+  {q:"Mozambique and Tanzania together have discovered approximately how much natural gas?",opts:["~25 TCF","~80 TCF","~200 TCF","~500 TCF"],c:2,e:"Mozambique has about 148 TCF of recoverable gas discovered, mostly in the offshore Rovuma Basin (S&P Global), and Tanzania about 57 TCF (Tanzania's energy regulator) — roughly 200 TCF together. These are among the largest gas discoveries of the 21st century."},
   {q:"A price re-opener clause in a long-term LNG SPA allows:",opts:["The seller to redirect cargoes to alternative buyers at any time","Either party to request price renegotiation if market conditions have changed materially, typically every 3–5 years","The buyer to cancel the contract if the LNG price exceeds 120% of spot","Automatic quarterly price adjustments linked to oil price movements"],c:1,e:"Price re-openers allow either party to trigger renegotiation if \"material\" market changes have occurred (a contested concept in itself). The 2014–2016 oil price collapse triggered widespread re-opener discussions as long-term oil-indexed contracts priced far above collapsed spot rates."},
   {q:"Boil-Off Gas (BOG) on an LNG carrier refers to:",opts:["Gas vented from safety pressure relief valves during rough seas","LNG that naturally vaporises during the voyage — used as ship fuel in modern vessels","The gas burned during liquefaction train startup commissioning","CO₂ separated from the LNG during the regasification process"],c:1,e:"A small percentage of LNG (typically 0.05–0.15%/day) naturally vaporises due to heat ingress through insulation. Modern LNG carriers are designed to use this Boil-Off Gas as fuel for propulsion engines (or re-liquefied), simultaneously managing BOG and reducing bunker fuel costs."},
   {q:"A gas aggregator's key credit risk in the domestic gas value chain is:",opts:["That the upstream gas field will produce below expected volumes","That it must pay upstream producers even if downstream customers delay payment","That the regasification terminal will be offline when gas is needed","That international LNG prices will fall below domestic contract prices"],c:1,e:"The aggregator sits between producers (who must be paid monthly) and potentially thousands of downstream customers (who may pay late or not at all). The aggregator's obligation to pay upstream continues regardless of downstream collection — creating a 'credit squeeze' risk that requires strong balance sheet management or back-to-back payment securitisation."},
@@ -2201,52 +2160,6 @@ function filterGloss(v){
   document.querySelectorAll('.gi').forEach(g=>{g.classList.toggle('hidden',!!v&&!g.dataset.search.includes(low))});
 }
 
-/* ═════════════ AI TUTOR ═════════════ */
-// ▼▼▼ PASTE YOUR ANTHROPIC API KEY HERE ▼▼▼
-const ANTHROPIC_API_KEY = 'YOUR_API_KEY_HERE';
-// ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
-
-let aiOpen=false;
-function toggleAI(){aiOpen=!aiOpen;document.getElementById('ai-drawer').classList.toggle('open',aiOpen)}
-function askAI(msg){document.getElementById('ai-input').value=msg;sendAI()}
-async function sendAI(){
-  const inp=document.getElementById('ai-input');
-  const msg=inp.value.trim();if(!msg)return;
-  inp.value='';inp.style.height='38px';
-  const msgs=document.getElementById('ai-msgs');
-  // User message
-  const um=document.createElement('div');um.className='ai-msg user';um.textContent=msg;msgs.appendChild(um);
-  // Typing indicator
-  const tm=document.createElement('div');tm.className='ai-msg bot typing';
-  tm.innerHTML='<span class="dot"></span><span class="dot"></span><span class="dot"></span>';
-  msgs.appendChild(tm);msgs.scrollTop=msgs.scrollHeight;
-  document.getElementById('ai-send').disabled=true;
-  const systemPrompt=`You are an expert LNG and natural gas instructor embedded in an interactive learning platform. The student is currently studying "${document.getElementById('ai-topic').textContent}". 
-
-Your role: Explain concepts clearly, concisely, and accurately using original explanations (not copying any copyrighted text). Use real-world examples, analogies, and numbers where helpful. Keep responses to 3–6 sentences unless the question genuinely requires more. Use markdown-style bold (**text**) for emphasis. Always be encouraging and educational.
-
-Core topics you cover: gas composition and processing, liquefaction physics and technology (C3MR, Cascade, FLNG), the 8-link LNG value chain, shipping and FSRU technology, oil-indexed pricing (P = α × JCC + β), take-or-pay contracts, netback pricing, project structures (Integrated/Merchant/Tolling), government policy (DSO, Gas Master Plans, fiscal regimes), LNG project development phases (Screening/Pre-FEED/FEED/FID/EPC), and African gas markets.`;
-  try{
-    const resp=await fetch('https://api.anthropic.com/v1/messages',{
-      method:'POST',
-      headers:{'Content-Type':'application/json','x-api-key':ANTHROPIC_API_KEY,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
-      body:JSON.stringify({model:'claude-sonnet-4-20250514',max_tokens:500,system:systemPrompt,messages:[{role:'user',content:msg}]})
-    });
-    const data=await resp.json();
-    tm.remove();
-    const bm=document.createElement('div');bm.className='ai-msg bot';
-    const text=(data.content&&data.content[0]&&data.content[0].text)||'I couldn\'t generate a response right now. Please try again.';
-    bm.innerHTML=text.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\n/g,'<br>');
-    msgs.appendChild(bm);
-  }catch(err){
-    tm.remove();
-    const em=document.createElement('div');em.className='ai-msg bot';
-    em.innerHTML='<strong>Note:</strong> AI responses require an active API connection. Try refreshing or check your network. In the meantime, use the knowledge checks and glossary to explore concepts!';
-    msgs.appendChild(em);
-  }
-  document.getElementById('ai-send').disabled=false;
-  msgs.scrollTop=msgs.scrollHeight;
-}
 
 /* ═════════════ INIT ═════════════ */
 document.addEventListener('DOMContentLoaded',()=>{
@@ -2259,9 +2172,6 @@ document.addEventListener('DOMContentLoaded',()=>{
     n.addEventListener('click',()=>go(n.dataset.panel));
   });
   updateProg();
-  // Auto-resize AI textarea
-  const ai=document.getElementById('ai-input');
-  if(ai)ai.addEventListener('input',()=>{ai.style.height='38px';ai.style.height=Math.min(ai.scrollHeight,120)+'px'});
 });
 </script>
 <script data-goatcounter="https://rahulsharma-oer.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
